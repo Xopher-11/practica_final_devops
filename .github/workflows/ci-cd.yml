@@ -20,7 +20,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Correr pruebas
-        run: pytest
+        run: python -m pytest
 
       - name: Login Docker Hub
         uses: docker/login-action@v3
