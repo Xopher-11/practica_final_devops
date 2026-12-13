@@ -36,5 +36,4 @@ jobs:
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-devops:latest
 
       - name: Deploy en Render
-        if: ${{ secrets.RENDER_DEPLOY_HOOK != '' }}
         run: curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
